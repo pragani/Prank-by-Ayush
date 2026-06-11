@@ -1,0 +1,151 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>System Update</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #111;
+            color: white;
+            margin-top: 100px;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 30px;
+            background: #333;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .progress {
+            width: 0%;
+            height: 100%;
+            background: #00ff66;
+            transition: width 0.2s;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Installing Critical Update...</h1>
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+    <p id="percent">0%</p>
+    <div id="message"></div>
+</div>
+
+<script>
+let progress = 0;
+let bar = document.getElementById("progress");
+let percent = document.getElementById("percent");
+let message = document.getElementById("message");
+
+let interval = setInterval(() => {
+    progress++;
+    bar.style.width = progress + "%";
+    percent.innerText = progress + "%";
+
+    if (progress >= 100) {
+        clearInterval(interval);
+        document.querySelector("h1").innerText = "Update Complete!";
+        message.innerHTML = "😂 <b>You got pranked!</b> 😂";
+    }
+}, 80);
+</script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Phone Security Scan</title>
+<style>
+body{
+    background:#000;
+    color:#00ff00;
+    font-family:Consolas,monospace;
+    padding:20px;
+}
+#terminal{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.8;
+}
+.blink{
+    animation:blink 1s infinite;
+}
+@keyframes blink{
+    50%{opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<div id="terminal">
+    <div id="output"></div>
+    <span class="blink">█</span>
+</div>
+
+<script>
+const messages = [
+"Connecting to device...",
+"Device found ✓",
+"Scanning WhatsApp...",
+"Found 7,392 unread messages from Mom.",
+"Scanning Instagram...",
+"Detected 1,842 selfies.",
+"Analyzing selfies...",
+"Result: 98% pose, 2% photography.",
+"Scanning Snapchat...",
+"WARNING: Excessive streak addiction detected.",
+"Checking gallery...",
+"Found 14 blurry screenshots you'll never use.",
+"Running AI personality test...",
+"Result: Professional procrastinator.",
+"Uploading results to NASA...",
+"NASA rejected the data.",
+"",
+"⚠️ CRITICAL ALERT ⚠️",
+"Your phone has been diagnosed with...",
+"",
+"TOO MUCH CURIOSITY!",
+"",
+"😂 YOU GOT PRANKED 😂",
+"All Credit Goes To Mr. Ayush Kumar Pragani"
+];
+
+let i = 0;
+const output = document.getElementById("output");
+
+function typeMessage(){
+    if(i < messages.length){
+        output.innerHTML += messages[i] + "<br>";
+        window.scrollTo(0, document.body.scrollHeight);
+        i++;
+        setTimeout(typeMessage, 1200);
+    }
+}
+
+typeMessage();
+</script>
+
+</body>
+</html>
